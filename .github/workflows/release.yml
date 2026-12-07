@@ -1,0 +1,32 @@
+name: Release
+
+# Push a tag such as v1.0.0 to build agent-ready-toolkit-1.0.0.zip and attach it to a GitHub release.
+# The zip holds the folder "agent-ready-toolkit" and leaves out the files marked export-ignore in .gitattributes.
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check that the tag matches the plugin version
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          grep -q "Version:           ${VERSION}$" agent-ready-toolkit.php
+          grep -q "Stable tag: ${VERSION}$" readme.txt
+          echo "VERSION=${VERSION}" >> "$GITHUB_ENV"
+
+      - name: Build zip
+        run: git archive --format=zip --prefix=agent-ready-toolkit/ -o "agent-ready-toolkit-${VERSION}.zip" HEAD
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: agent-ready-toolkit-${{ env.VERSION }}.zip
+          generate_release_notes: true

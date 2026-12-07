@@ -1,0 +1,651 @@
+# Danish translation for Agent Ready Toolkit.
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Agent Ready Toolkit 1.0.0\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: agent-ready-toolkit\n"
+
+#. URI of the plugin
+#: agent-ready-toolkit.php
+msgid "https://intdev.dk/agent-ready/"
+msgstr "https://intdev.dk/agent-ready/"
+
+#. Description of the plugin
+#: agent-ready-toolkit.php
+msgid "Makes WordPress sites ready for AI agents: robots.txt rules for AI bots, Agent Skills discovery, Markdown content negotiation, Organization schema, cache exclusions and a live self-check. Works with or without Elementor Pro, Yoast SEO and Rank Math."
+msgstr "Gør WordPress-sites klar til AI-agenter: robots.txt-regler for AI-bots, Agent Skills discovery, Markdown content negotiation, Organization-schema, cache-undtagelser og et live selvtjek. Virker med og uden Elementor Pro, Yoast SEO og Rank Math."
+
+#. Author of the plugin
+#: agent-ready-toolkit.php
+msgid "Interactive Developing ApS"
+msgstr "Interactive Developing ApS"
+
+#. Author URI of the plugin
+#: agent-ready-toolkit.php
+msgid "https://intdev.dk"
+msgstr "https://intdev.dk"
+
+#: admin/self-check.php:51
+msgid "Running…"
+msgstr "Kører…"
+
+#: admin/self-check.php:52 admin/self-check.php:116
+msgid "Run self-check"
+msgstr "Kør selvtjek"
+
+#: admin/self-check.php:53
+msgid "OK"
+msgstr "OK"
+
+#: admin/self-check.php:54
+msgctxt "self-check status"
+msgid "Check"
+msgstr "Tjek"
+
+#: admin/self-check.php:55
+msgid "Error"
+msgstr "Fejl"
+
+#: admin/self-check.php:56
+msgid "Skipped"
+msgstr "Sprunget over"
+
+#. translators: %1$d: passed checks, %2$d: checks to look at, %3$d: errors.
+#: admin/self-check.php:58
+#, php-format
+msgid "Done: %1$d OK, %2$d to check, %3$d errors."
+msgstr "Færdig: %1$d OK, %2$d at tjekke, %3$d fejl."
+
+#. translators: %s: HTTP status code.
+#: admin/self-check.php:60
+#, php-format
+msgid "HTTP status %s."
+msgstr "HTTP-status %s."
+
+#. translators: %s: error message.
+#: admin/self-check.php:62
+#, php-format
+msgid "Could not fetch the URL: %s"
+msgstr "Kunne ikke hente adressen: %s"
+
+#. translators: %s: error message.
+#: admin/self-check.php:63
+msgid "robots.txt"
+msgstr "robots.txt"
+
+#. translators: %d: number of named bot groups.
+#: admin/self-check.php:65
+#, php-format
+msgid "Served as text. %d named bot groups."
+msgstr "Serveres som tekst. %d navngivne bot-grupper."
+
+#. translators: %d: number of named bot groups.
+#: admin/self-check.php:66
+msgid "Does not look like a robots.txt file (no User-agent line)."
+msgstr "Ligner ikke en robots.txt-fil (ingen User-agent-linje)."
+
+#. translators: %s: list of missing rules.
+#: admin/self-check.php:68
+#, php-format
+msgid "Missing rules: %s"
+msgstr "Manglende regler: %s"
+
+#. translators: %s: list of missing rules.
+#: admin/self-check.php:69
+msgid "The site discourages search engines (Settings → Reading)."
+msgstr "Sitet beder søgemaskiner om ikke at indeksere (Indstillinger → Læsning)."
+
+#: admin/self-check.php:70
+msgid "llms.txt"
+msgstr "llms.txt"
+
+#. translators: %s: first line of llms.txt.
+#: admin/self-check.php:72
+#, php-format
+msgid "Found. Starts with: %s"
+msgstr "Fundet. Starter med: %s"
+
+#. translators: %s: first line of llms.txt.
+#: admin/self-check.php:73
+msgid "Found, but it does not start with a \"# \" heading."
+msgstr "Fundet, men den starter ikke med en \"# \"-overskrift."
+
+#: admin/self-check.php:74
+msgid "Not found. Turn on llms.txt in Yoast SEO, Rank Math or Elementor Agent Ready, or upload one to the web root."
+msgstr "Ikke fundet. Slå llms.txt til i Yoast SEO, Rank Math eller Elementor Agent Ready, eller upload en fil til webroden."
+
+#: admin/self-check.php:75
+msgid "Agent Skills"
+msgstr "Agent Skills"
+
+#: admin/self-check.php:76
+msgid "Section 3 is off, and nothing else serves an index."
+msgstr "Sektion 3 er slået fra, og intet andet serverer et index."
+
+#: admin/self-check.php:77
+msgid "index.json is not valid JSON with a skills list."
+msgstr "index.json er ikke gyldig JSON med en skills-liste."
+
+#. translators: %d: number of skills.
+#: admin/self-check.php:79
+#, php-format
+msgid "%d skill(s), SKILL.md found and the digest matches."
+msgstr "%d skill(s), SKILL.md fundet, og digest passer."
+
+#. translators: %d: number of skills.
+#: admin/self-check.php:81
+#, php-format
+msgid "%d skill(s) and SKILL.md found. The digest was not checked (needs HTTPS)."
+msgstr "%d skill(s) og SKILL.md fundet. Digest blev ikke tjekket (kræver HTTPS)."
+
+#. translators: %d: number of skills.
+#: admin/self-check.php:82
+msgid "The digest in index.json does not match SKILL.md. A cache may serve an old version."
+msgstr "Digest i index.json passer ikke med SKILL.md. En cache serverer måske en gammel version."
+
+#: admin/self-check.php:83
+msgid "SKILL.md is missing or does not start with front matter (---)."
+msgstr "SKILL.md mangler eller starter ikke med front matter (---)."
+
+#: admin/self-check.php:84
+msgid "Markdown"
+msgstr "Markdown"
+
+#. translators: %s: URL of the Markdown version.
+#: admin/self-check.php:86
+#, php-format
+msgid "The front page answers Accept: text/markdown with Markdown (%s)."
+msgstr "Forsiden svarer Accept: text/markdown med Markdown (%s)."
+
+#. translators: %s: URL of the Markdown version.
+#: admin/self-check.php:87
+msgid "The .md version exists, but Accept: text/markdown still gets HTML. Turn on section 7, and check that the page cache varies on Accept."
+msgstr ".md-versionen findes, men Accept: text/markdown får stadig HTML. Slå sektion 7 til, og tjek at page cachen skelner på Accept."
+
+#. translators: %s: URL.
+#: admin/self-check.php:89
+#, php-format
+msgid "No Markdown version of the front page found at %s."
+msgstr "Ingen Markdown-version af forsiden fundet på %s."
+
+#. translators: %s: URL.
+#: admin/self-check.php:90
+msgid "No Markdown pages on this site (needs for example Elementor Pro Agent Ready)."
+msgstr "Ingen Markdown-sider på sitet (kræver fx Elementor Pro Agent Ready)."
+
+#: admin/self-check.php:91
+msgid "The HTML front page has no \"Vary: Accept\" header. A cache may serve HTML to agents or Markdown to browsers."
+msgstr "HTML-forsiden har ingen \"Vary: Accept\"-header. En cache kan sende HTML til agenter eller Markdown til browsere."
+
+#: admin/self-check.php:92
+msgid "Organization schema"
+msgstr "Organization-schema"
+
+#. translators: %s: list of schema properties.
+#: admin/self-check.php:94
+#, php-format
+msgid "Found on the front page with: %s"
+msgstr "Fundet på forsiden med: %s"
+
+#. translators: %s: list of schema properties.
+#: admin/self-check.php:95
+msgid "No Organization JSON-LD found on the front page."
+msgstr "Ingen Organization JSON-LD fundet på forsiden."
+
+#. translators: 1: number of Organization nodes, 2: list of the nodes (type, name and @id).
+#: admin/self-check.php:97
+#, php-format
+msgid "%1$d Organization nodes for this site with different @id: %2$s. Search engines may see two organizations. Remove one, or give them the same @id."
+msgstr "%1$d Organization-noder for dette site med forskelligt @id: %2$s. Søgemaskiner kan se to organisationer. Fjern den ene, eller giv dem samme @id."
+
+#. translators: %d: number of other organizations.
+#: admin/self-check.php:99
+#, php-format
+msgid "%d other organization(s) on the page, for example businesses in a list. They are not counted as duplicates."
+msgstr "%d anden/andre organisation(er) på siden, fx virksomheder i en liste. De tælles ikke som dubletter."
+
+#. translators: %d: number of other organizations.
+#: admin/self-check.php:100
+msgid "The checks run in your browser as a visitor who is not logged in, and skip the browser cache. A CDN or page cache may still answer."
+msgstr "Testene kører i din browser som en besøgende, der ikke er logget ind, og uden om browserens cache. Et CDN eller en page cache kan stadig svare."
+
+#: admin/self-check.php:113
+msgid "Self-check"
+msgstr "Selvtjek"
+
+#: admin/self-check.php:114
+msgid "Tests robots.txt, llms.txt, Agent Skills, Markdown and the Organization schema live on the site, the way an AI agent sees them."
+msgstr "Tester robots.txt, llms.txt, Agent Skills, Markdown og Organization-schema live på sitet, sådan som en AI-agent ser dem."
+
+#: admin/self-check.php:122
+msgid "Status"
+msgstr "Status"
+
+#: admin/self-check.php:123
+msgid "Check"
+msgstr "Test"
+
+#: admin/self-check.php:124
+msgid "Result"
+msgstr "Resultat"
+
+#: admin/self-check.php:131
+msgid "The self-check needs JavaScript."
+msgstr "Selvtjekket kræver JavaScript."
+
+#: admin/self-check.php:144
+msgid "Agent Skills index"
+msgstr "Agent Skills-index"
+
+#: admin/self-check.php:148
+msgid "Front page as Markdown"
+msgstr "Forside som Markdown"
+
+#: admin/self-check.php:150
+msgid "Rich Results Test"
+msgstr "Rich Results Test"
+
+#: admin/self-check.php:151
+msgid "Schema Markup Validator"
+msgstr "Schema Markup Validator"
+
+#: admin/self-check.php:158
+msgid "Open in a new window:"
+msgstr "Åbn i nyt vindue:"
+
+#: admin/settings.php:15 admin/settings.php:16 admin/settings.php:353
+msgid "Agent Ready Toolkit"
+msgstr "Agent Ready Toolkit"
+
+#: admin/settings.php:31
+msgid "Settings"
+msgstr "Indstillinger"
+
+#: admin/settings.php:272
+msgid "WebMCP status unknown: visit the front page once and reload this page."
+msgstr "WebMCP-status ukendt: besøg forsiden én gang, og genindlæs siden her."
+
+#. translators: %s: script handle.
+#: admin/settings.php:280
+#, php-format
+msgid "Elementor's WebMCP script (%s) was not found on the front end at the last visit. Turn on WebMCP in Elementor → Agent Ready → Agent Access, or this section does nothing."
+msgstr "Elementors WebMCP-script (%s) blev ikke fundet på frontend ved seneste besøg. Slå WebMCP til i Elementor → Agent Ready → Agent Access, ellers gør denne sektion ingenting."
+
+#: admin/settings.php:286
+msgid "WebMCP script found on the front end."
+msgstr "WebMCP-script fundet på frontend."
+
+#: admin/settings.php:294
+msgid "<strong>There is a physical robots.txt file in the web root.</strong> The web server serves it directly, so neither WordPress, your SEO plugin nor this plugin can change it. Make a copy and delete it."
+msgstr "<strong>Der ligger en fysisk robots.txt i webroden.</strong> Webserveren sender den direkte, så hverken WordPress, dit SEO-plugin eller dette plugin kan ændre den. Tag en kopi, og slet den."
+
+#: admin/settings.php:299
+msgid "The site is set to discourage search engines (Settings → Reading), so the robots.txt rules are not used."
+msgstr "Sitet beder søgemaskiner om ikke at indeksere (Indstillinger → Læsning), så robots.txt-reglerne bruges ikke."
+
+#: admin/settings.php:312
+msgid "No named bot groups found in robots.txt. That is fine if no plugin adds groups for AI bots (Elementor Agent Ready does)."
+msgstr "Ingen navngivne bot-grupper fundet i robots.txt. Det er i orden, hvis intet plugin tilføjer grupper for AI-bots (det gør Elementor Agent Ready)."
+
+#. translators: %d: number of bot groups.
+#: admin/settings.php:315
+#, php-format
+msgid "The rules are copied into %d named bot group."
+msgid_plural "The rules are copied into %d named bot groups."
+msgstr[0] "Reglerne er kopieret ind i %d navngiven bot-gruppe."
+msgstr[1] "Reglerne er kopieret ind i %d navngivne bot-grupper."
+
+#: admin/settings.php:318
+msgid "Preview of robots.txt (as WordPress generates it now)"
+msgstr "Forhåndsvisning af robots.txt (som WordPress genererer den nu)"
+
+#: admin/settings.php:331
+msgid "Yoast SEO detected: the fields are added to Yoast's Organization. Empty fields are left out."
+msgstr "Yoast SEO fundet: felterne tilføjes Yoasts Organization. Tomme felter udelades."
+
+#: admin/settings.php:333
+msgid "Rank Math detected: the fields are added to Rank Math's Organization. Empty fields are left out."
+msgstr "Rank Math fundet: felterne tilføjes Rank Maths Organization. Tomme felter udelades."
+
+#: admin/settings.php:336
+msgid "Your SEO plugin may already print an Organization. This plugin prints its own Organization JSON-LD on the front page. Check the result in the Rich Results Test and turn one of them off if you see two."
+msgstr "Dit SEO-plugin udskriver måske allerede en Organization. Dette plugin udskriver sin egen Organization JSON-LD på forsiden. Tjek resultatet i Rich Results Test, og slå den ene fra, hvis der er to."
+
+#: admin/settings.php:338
+msgid "No SEO plugin detected: this plugin prints its own Organization JSON-LD on the front page, with the site name, URL, site icon and the fields below."
+msgstr "Intet SEO-plugin fundet: dette plugin udskriver sin egen Organization JSON-LD på forsiden med sitets navn, URL, ikon og felterne nedenfor."
+
+#: admin/settings.php:355
+msgid "Makes the site ready for AI agents. Turn on only the sections the site needs, and test each change."
+msgstr "Gør sitet klar til AI-agenter. Slå kun de sektioner til, sitet har brug for, og test hver ændring."
+
+#: admin/settings.php:362
+msgid "1. robots.txt"
+msgstr "1. robots.txt"
+
+#: admin/settings.php:362
+msgid "Works with the virtual robots.txt only. Delete a physical <code>robots.txt</code> in the web root."
+msgstr "Virker kun med virtuel robots.txt. Slet en fysisk <code>robots.txt</code> i webroden."
+
+#: admin/settings.php:366 admin/settings.php:413 admin/settings.php:495 admin/settings.php:590 admin/settings.php:625
+msgid "Enable"
+msgstr "Aktivér"
+
+#: admin/settings.php:368
+msgid "Add own Disallow rules"
+msgstr "Tilføj egne Disallow-regler"
+
+#: admin/settings.php:372
+msgid "Private paths"
+msgstr "Private stier"
+
+#: admin/settings.php:376
+msgid "One path per line, starting with <code>/</code>. Added under <code>User-agent: *</code>."
+msgstr "Én sti pr. linje, der starter med <code>/</code>. Tilføjes under <code>User-agent: *</code>."
+
+#: admin/settings.php:379
+msgid "AI bot groups"
+msgstr "AI-bot-grupper"
+
+#: admin/settings.php:381
+msgid "Copy the paths and /wp-admin/ into named bot groups (for example from Elementor Agent Ready)"
+msgstr "Kopiér stierne og /wp-admin/ ind i navngivne bot-grupper (fx fra Elementor Agent Ready)"
+
+#: admin/settings.php:383
+msgid "Bots with their own <code>User-agent</code> group do not inherit the rules from <code>*</code>."
+msgstr "Bots med egen <code>User-agent</code>-gruppe arver ikke reglerne fra <code>*</code>."
+
+#: admin/settings.php:389
+msgid "2. Security"
+msgstr "2. Sikkerhed"
+
+#: admin/settings.php:393
+msgid "Application Passwords"
+msgstr "Application Passwords"
+
+#: admin/settings.php:398
+msgid "Unchanged (WordPress default)"
+msgstr "Uændret (WordPress-standard)"
+
+#: admin/settings.php:399
+msgid "Administrators only"
+msgstr "Kun administratorer"
+
+#: admin/settings.php:400
+msgid "Turned off"
+msgstr "Slået fra"
+
+#: admin/settings.php:404
+msgid "Agent discovery files (such as Elementor's <code>auth.md</code>) can point agents to Application Passwords. Turn them off if nobody uses them."
+msgstr "Agent-filer (fx Elementors <code>auth.md</code>) kan henvise agenter til Application Passwords. Slå dem fra, hvis ingen bruger dem."
+
+#: admin/settings.php:409
+msgid "3. Agent Skills discovery"
+msgstr "3. Agent Skills discovery"
+
+#: admin/settings.php:409
+msgid "Serves <code>/.well-known/agent-skills/index.json</code> and <code>SKILL.md</code>. The digest is calculated automatically."
+msgstr "Serverer <code>/.well-known/agent-skills/index.json</code> og <code>SKILL.md</code>. Digest beregnes automatisk."
+
+#: admin/settings.php:415
+msgid "Publish an agent skill"
+msgstr "Udgiv en agent skill"
+
+#: admin/settings.php:419
+msgid "Skill name"
+msgstr "Skill-navn"
+
+#: admin/settings.php:423
+msgid "Lowercase letters and hyphens, at most 64 characters."
+msgstr "Små bogstaver og bindestreger, maks. 64 tegn."
+
+#: admin/settings.php:426
+msgid "Description (SKILL.md)"
+msgstr "Beskrivelse (SKILL.md)"
+
+#: admin/settings.php:430
+msgid "Start with <strong>\"Use when …\"</strong> and add keywords in the language of the site's visitors. One line."
+msgstr "Start med <strong>\"Use when …\"</strong>, og tilføj søgeord på de besøgendes sprog. Én linje."
+
+#: admin/settings.php:433
+msgid "Description (index.json)"
+msgstr "Beskrivelse (index.json)"
+
+#: admin/settings.php:435
+msgid "Empty = same as above"
+msgstr "Tom = samme som ovenfor"
+
+#: admin/settings.php:437
+msgid "Scanners expect it to say <em>when</em> the skill should be used."
+msgstr "Scannere forventer, at den siger, <em>hvornår</em> skill'en skal bruges."
+
+#: admin/settings.php:440
+msgid "Content (Markdown)"
+msgstr "Indhold (Markdown)"
+
+#: admin/settings.php:444
+msgid "Placeholders: <code>{home}</code> = the front page URL, <code>{site}</code> = the site name. Use real start URLs and mention login requirements."
+msgstr "Pladsholdere: <code>{home}</code> = forsidens URL, <code>{site}</code> = sitets navn. Brug rigtige start-URL'er, og nævn login-krav."
+
+#: admin/settings.php:450
+msgid "4. WebMCP (Elementor Pro)"
+msgstr "4. WebMCP (Elementor Pro)"
+
+#: admin/settings.php:454
+msgid "Script position"
+msgstr "Script-placering"
+
+#: admin/settings.php:456
+msgid "Move Elementor's WebMCP script first in <head> (defer)"
+msgstr "Flyt Elementors WebMCP-script forrest i <head> (defer)"
+
+#: admin/settings.php:458
+msgid "The Agent Ready scanner reads the first eight scripts only. Needs WebMCP turned on in Elementor."
+msgstr "Agent Ready-scanneren læser kun de første otte scripts. Kræver, at WebMCP er slået til i Elementor."
+
+#: admin/settings.php:465
+msgid "5. Performance"
+msgstr "5. Performance"
+
+#: admin/settings.php:469
+msgid "srcset"
+msgstr "srcset"
+
+#: admin/settings.php:471
+msgid "Only image sizes up to 2× the displayed width"
+msgstr "Kun billedstørrelser op til 2× den viste bredde"
+
+#: admin/settings.php:475
+msgid "Block editor global styles"
+msgstr "Blokeditorens global styles"
+
+#: admin/settings.php:480
+msgid "Keep"
+msgstr "Behold"
+
+#: admin/settings.php:481
+msgid "Remove on the front page"
+msgstr "Fjern på forsiden"
+
+#: admin/settings.php:482
+msgid "Remove everywhere"
+msgstr "Fjern overalt"
+
+#: admin/settings.php:486
+msgid "Page builder sites rarely use them. Test cart and checkout if you choose \"everywhere\"."
+msgstr "Sites bygget med page builder bruger dem sjældent. Test kurv og kasse, hvis du vælger \"overalt\"."
+
+#: admin/settings.php:491
+msgid "6. Organization schema"
+msgstr "6. Organization-schema"
+
+#: admin/settings.php:497
+msgid "Add Organization details"
+msgstr "Tilføj oplysninger om organisationen"
+
+#: admin/settings.php:501
+msgid "Description"
+msgstr "Beskrivelse"
+
+#: admin/settings.php:507
+msgid "Legal name"
+msgstr "Juridisk navn"
+
+#: admin/settings.php:513
+msgid "VAT number (vatID)"
+msgstr "Momsnummer (vatID)"
+
+#: admin/settings.php:517
+msgid "Country code followed by the number, for example DK + CVR number."
+msgstr "Landekode efterfulgt af nummeret, fx DK + CVR-nummer."
+
+#: admin/settings.php:520
+msgid "Email"
+msgstr "E-mail"
+
+#: admin/settings.php:526
+msgid "Phone"
+msgstr "Telefon"
+
+#: admin/settings.php:532
+msgid "Street address"
+msgstr "Adresse"
+
+#: admin/settings.php:538
+msgid "Postal code"
+msgstr "Postnummer"
+
+#: admin/settings.php:542
+msgid "Without country code."
+msgstr "Uden landekode."
+
+#: admin/settings.php:545
+msgid "City"
+msgstr "By"
+
+#: admin/settings.php:551
+msgid "Region"
+msgstr "Region"
+
+#: admin/settings.php:557
+msgid "Country (ISO code)"
+msgstr "Land (ISO-kode)"
+
+#: admin/settings.php:563
+msgid "Contact type"
+msgstr "Kontakttype"
+
+#: admin/settings.php:569
+msgid "Language"
+msgstr "Sprog"
+
+#: admin/settings.php:573
+msgid "Language code for the contact point, for example <code>da</code> or <code>en</code>."
+msgstr "Sprogkode for kontaktpunktet, fx <code>da</code> eller <code>en</code>."
+
+#: admin/settings.php:576
+msgid "Profiles (sameAs)"
+msgstr "Profiler (sameAs)"
+
+#: admin/settings.php:580
+msgid "One URL per line: social profiles, GitHub, business registers. Merged with the profiles your SEO plugin already lists."
+msgstr "Én URL pr. linje: sociale profiler, GitHub, virksomhedsregistre. Lægges sammen med de profiler, dit SEO-plugin allerede viser."
+
+#: admin/settings.php:586
+msgid "7. Markdown content negotiation"
+msgstr "7. Markdown content negotiation"
+
+#: admin/settings.php:586
+msgid "Requests with <code>Accept: text/markdown</code> are sent on (303) to the page's <code>.md</code> version, and <code>Vary: Accept</code> is added. Needs Markdown pages (for example from Elementor Agent Ready)."
+msgstr "Forespørgsler med <code>Accept: text/markdown</code> sendes videre (303) til sidens <code>.md</code>-version, og <code>Vary: Accept</code> tilføjes. Kræver Markdown-sider (fx fra Elementor Agent Ready)."
+
+#: admin/settings.php:592
+msgid "Content negotiation and Vary: Accept"
+msgstr "Content negotiation og Vary: Accept"
+
+#: admin/settings.php:596
+msgid "Front page .md"
+msgstr "Forsidens .md"
+
+#: admin/settings.php:600
+msgid "Elementor uses <code>/index.md</code>."
+msgstr "Elementor bruger <code>/index.md</code>."
+
+#: admin/settings.php:607
+msgid "8. Markdown for a product page (WooCommerce)"
+msgstr "8. Markdown for produktside (WooCommerce)"
+
+#: admin/settings.php:607
+msgid "Serves <code>/&lt;slug&gt;.md</code> with published products: name, price, link and short description. For pages that get no .md version otherwise."
+msgstr "Serverer <code>/&lt;slug&gt;.md</code> med publicerede produkter: navn, pris, link og kort beskrivelse. Til sider, der ellers ikke får en .md-version."
+
+#: admin/settings.php:611
+msgid "Page slug"
+msgstr "Sidens slug"
+
+#: admin/settings.php:615
+msgid "Empty = off. Published products only, at most 50."
+msgstr "Tom = slået fra. Kun publicerede produkter, maks. 50."
+
+#: admin/settings.php:621
+msgid "9. Cache exclusions"
+msgstr "9. Cache-undtagelser"
+
+#: admin/settings.php:621
+msgid "Sets <code>DONOTCACHEPAGE</code> and no-cache headers. Respected by WP Super Cache, WP Rocket, W3 Total Cache, LiteSpeed Cache and others."
+msgstr "Sætter <code>DONOTCACHEPAGE</code> og no-cache-headers. Respekteres af WP Super Cache, WP Rocket, W3 Total Cache, LiteSpeed Cache m.fl."
+
+#: admin/settings.php:627
+msgid "Exclude paths from the page cache"
+msgstr "Undtag stier fra page cache"
+
+#: admin/settings.php:631
+msgid "One path per line. Matches the path and everything below it."
+msgstr "Én sti pr. linje. Matcher stien og alt under den."
+
+#. translators: %s: list of paths.
+#: admin/settings.php:634
+#, php-format
+msgid "Suggested by WooCommerce: %s"
+msgstr "Forslag fra WooCommerce: %s"
+
+#: admin/settings.php:637
+msgid "Paths"
+msgstr "Stier"
+
+#: admin/settings.php:649
+msgid "4. WebMCP (needs Elementor Pro)"
+msgstr "4. WebMCP (kræver Elementor Pro)"
+
+#: admin/settings.php:652
+msgid "7. Markdown content negotiation (needs Markdown pages, for example from Elementor Pro)"
+msgstr "7. Markdown content negotiation (kræver Markdown-sider, fx fra Elementor Pro)"
+
+#: admin/settings.php:655
+msgid "8. Markdown for a product page (needs WooCommerce)"
+msgstr "8. Markdown for produktside (kræver WooCommerce)"
+
+#: admin/settings.php:658
+msgid "Not available on this site:"
+msgstr "Ikke tilgængelig på dette site:"
+
+#: admin/settings.php:713
+msgid "Developed by Intdev.dk"
+msgstr "Udviklet af Intdev.dk"
+
+#. translators: %s: product price.
+#: includes/markdown.php:145
+#, php-format
+msgid "Price: %s"
+msgstr "Pris: %s"
+
+#. translators: %s: product URL.
+#: includes/markdown.php:148
+#, php-format
+msgid "Link: %s"
+msgstr "Link: %s"

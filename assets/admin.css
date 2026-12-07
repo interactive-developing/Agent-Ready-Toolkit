@@ -1,0 +1,64 @@
+.artk-wrap .artk-self-check {
+	max-width: 960px;
+	margin: 16px 0 24px;
+}
+
+.artk-wrap .artk-results td:first-child {
+	white-space: nowrap;
+	font-weight: 600;
+}
+
+.artk-wrap .artk-status-pass {
+	color: #008a20;
+}
+
+.artk-wrap .artk-status-warn {
+	color: #996800;
+}
+
+.artk-wrap .artk-status-fail {
+	color: #d63638;
+}
+
+.artk-wrap .artk-status-skip {
+	color: #646970;
+}
+
+.artk-wrap .artk-summary {
+	margin-left: 8px;
+}
+
+.artk-wrap .artk-pre {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 10px;
+	max-height: 360px;
+	overflow: auto;
+}
+
+.artk-wrap .artk-quick-links a {
+	white-space: nowrap;
+}
+
+.artk-wrap .artk-credit {
+	margin: 4px 0 12px;
+}
+
+.artk-wrap .artk-credit a {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: #50575e;
+	text-decoration: none;
+}
+
+.artk-wrap .artk-credit a:hover,
+.artk-wrap .artk-credit a:focus {
+	color: #2271b1;
+}
+
+.artk-wrap .artk-credit svg {
+	width: 27px;
+	height: 18px;
+	flex: none;
+}

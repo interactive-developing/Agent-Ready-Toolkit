@@ -1,0 +1,40 @@
+{
+	"name": "interactive-developing/agent-ready-toolkit",
+	"description": "WordPress plugin that makes sites ready for AI agents.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"homepage": "https://intdev.dk/agent-ready/",
+	"support": {
+		"issues": "https://github.com/interactive-developing/Agent-Ready-Toolkit/issues",
+		"source": "https://github.com/interactive-developing/Agent-Ready-Toolkit"
+	},
+	"authors": [
+		{
+			"name": "Interactive Developing ApS",
+			"homepage": "https://intdev.dk"
+		}
+	],
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^9.6",
+		"yoast/phpunit-polyfills": "^2.0",
+		"wp-coding-standards/wpcs": "^3.1",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		},
+		"platform": {
+			"php": "7.4.33"
+		}
+	},
+	"scripts": {
+		"lint": "phpcs",
+		"fix": "phpcbf",
+		"test": "phpunit"
+	}
+}
